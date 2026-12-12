@@ -1,1 +1,274 @@
-{"lastUpdated":"2026-12-12","note":"Japan release timing. Gashapon release weeks can vary by store and area.","releases":[{"channel":"Gashapon machines in Japan","franchise":"Dragon Ball","id":"db-tsumande-tsunagete-mascot","image":"https://kachicollect.com/blog/wp-content/uploads/2026/12/dragon-ball-tsumande-tsunagete-mascot-gashapon.jpg","imageAlt":"Promotional graphic showing the ten Dragon Ball Tsumande Tsunagete Mascot charms","lineup":["Goku","Vegeta","Piccolo","Frieza","Majin Buu"],"lineupNote":"Each character in ball-chain and lobster-clasp versions (10 types total), about 4.3 cm.","name":"Dragon Ball Tsumande Tsunagete Mascot","nameJa":"ドラゴンボール つまんでつなげてますこっと","priceYen":400,"releaseLabel":"Third week of December 2026","releaseSort":"2026-12-15","sourceName":"Kachi Collect December 2026 roundup","sourceUrl":"https://kachicollect.com/blog/en-ph/dragon-ball-collabs-december-2026/","types":10},{"channel":"Gashapon machines in Japan","franchise":"Kamen Rider","id":"kr-machibouke-5","image":"https://img.toy-people.com/member/179610131291_1200.jpg","imageAlt":"Promotional graphic for Kamen Rider Still Waiting for You 5","lineup":["MY-TH","ZERO-ONE","Drive","Gaim"],"lineupNote":"Waiting-pose figures, approximately 5 cm tall.","name":"Kamen Rider Machibouke / Still Waiting for You 5","nameJa":"仮面ライダー まちぼうけ5","priceYen":400,"releaseLabel":"Fourth week of December 2026","releaseSort":"2026-12-22","sourceName":"Toy People","sourceUrl":"https://www.toy-people.com/en/?p=117212","types":4},{"channel":"Gashapon machines in Japan","franchise":"Kamen Rider","id":"kr-kamen-nyaider-5","image":"https://img.toy-people.com/member/179630664027_1200.jpg","imageAlt":"Promotional graphic for Kamen Nyaider Part 5","lineup":["MY-TH","Kabuto","Kiva","Fourze"],"lineupNote":"Flocked cats dressed as Riders, with helmet and belt details.","name":"Kamen Nyaider Part 5","nameJa":"仮面にゃいだー Part5","priceYen":400,"releaseLabel":"Fourth week of December 2026","releaseSort":"2026-12-22","sourceName":"Toy People","sourceUrl":"https://www.toy-people.com/en/?p=117191","types":4},{"channel":"Gashapon machines in Japan","franchise":"Dragon Ball","id":"db-mejirushi-accessories-5","image":"https://dragon-ball-official.com/dragonball/jp/news/2026/11/s261130273_2.jpg?_=1797056520","imageAlt":"Official promotional graphic for Dragon Ball Mejirushi Accessories 5","lineup":["Son Gohan's mask","Electric rice cooker","Pilaf Machine","Pilaf","Cell's shed skin"],"lineupNote":"Marker accessories for umbrellas and personal items.","name":"Dragon Ball Mejirushi Accessories 5","nameJa":"ドラゴンボール めじるしアクセサリー5","priceYen":300,"releaseLabel":"January 2027","releaseSort":"2027-01-15","sourceName":"Dragon Ball Official","sourceUrl":"https://dragon-ball-official.com/news/01_4592.html","types":5},{"channel":"Gashapon machines / Gashapon Online in Japan","franchise":"Kamen Rider","id":"kr-dual-face-vol2","image":"https://img.toy-people.com/member/179524925775_1200.png","imageAlt":"Promotional graphic for DUAL FACE KAMEN RIDER vol.2","lineup":["Orga","Dark Kiva","Vram"],"lineupNote":"Rider and monster forms split in one figure, about 70 mm, with display stand. Gashapon Online preorders may ship around the same period; capsule-machine sales may come first.","name":"DUAL FACE KAMEN RIDER vol.2","nameJa":"DUAL FACE 仮面ライダー vol.2","priceYen":1000,"releaseLabel":"Late February 2027","releaseSort":"2027-02-25","sourceName":"Toy People","sourceUrl":"https://www.toy-people.com/en/?p=116812","types":3}]}
+{
+  "lastUpdated": "2026-12-12",
+  "note": "Japan / Asia release timing unless stated. Gashapon release weeks can vary by store and area; card and sticker dates can change.",
+  "releases": [
+    {
+      "channel": "Gashapon machines in Japan",
+      "franchise": "Dragon Ball",
+      "id": "db-tsumande-tsunagete-mascot",
+      "image": "https://kachicollect.com/blog/wp-content/uploads/2026/12/dragon-ball-tsumande-tsunagete-mascot-gashapon.jpg",
+      "imageAlt": "Promotional graphic showing the ten Dragon Ball Tsumande Tsunagete Mascot charms",
+      "lineup": [
+        "Goku",
+        "Vegeta",
+        "Piccolo",
+        "Frieza",
+        "Majin Buu"
+      ],
+      "lineupNote": "Each character in ball-chain and lobster-clasp versions (10 types total), about 4.3 cm.",
+      "name": "Dragon Ball Tsumande Tsunagete Mascot",
+      "nameJa": "ドラゴンボール つまんでつなげてますこっと",
+      "releaseLabel": "Third week of December 2026",
+      "releaseSort": "2026-12-15",
+      "sourceName": "Kachi Collect December 2026 roundup",
+      "sourceUrl": "https://kachicollect.com/blog/en-ph/dragon-ball-collabs-december-2026/",
+      "types": 10,
+      "category": "Gashapon",
+      "priceLabel": "¥400 / spin"
+    },
+    {
+      "channel": "Gashapon machines in Japan",
+      "franchise": "Kamen Rider",
+      "id": "kr-machibouke-5",
+      "image": "https://img.toy-people.com/member/179610131291_1200.jpg",
+      "imageAlt": "Promotional graphic for Kamen Rider Still Waiting for You 5",
+      "lineup": [
+        "MY-TH",
+        "ZERO-ONE",
+        "Drive",
+        "Gaim"
+      ],
+      "lineupNote": "Waiting-pose figures, approximately 5 cm tall.",
+      "name": "Kamen Rider Machibouke / Still Waiting for You 5",
+      "nameJa": "仮面ライダー まちぼうけ5",
+      "releaseLabel": "Fourth week of December 2026",
+      "releaseSort": "2026-12-22",
+      "sourceName": "Toy People",
+      "sourceUrl": "https://www.toy-people.com/en/?p=117212",
+      "types": 4,
+      "category": "Gashapon",
+      "priceLabel": "¥400 / spin"
+    },
+    {
+      "channel": "Gashapon machines in Japan",
+      "franchise": "Kamen Rider",
+      "id": "kr-kamen-nyaider-5",
+      "image": "https://img.toy-people.com/member/179630664027_1200.jpg",
+      "imageAlt": "Promotional graphic for Kamen Nyaider Part 5",
+      "lineup": [
+        "MY-TH",
+        "Kabuto",
+        "Kiva",
+        "Fourze"
+      ],
+      "lineupNote": "Flocked cats dressed as Riders, with helmet and belt details.",
+      "name": "Kamen Nyaider Part 5",
+      "nameJa": "仮面にゃいだー Part5",
+      "releaseLabel": "Fourth week of December 2026",
+      "releaseSort": "2026-12-22",
+      "sourceName": "Toy People",
+      "sourceUrl": "https://www.toy-people.com/en/?p=117191",
+      "types": 4,
+      "category": "Gashapon",
+      "priceLabel": "¥400 / spin"
+    },
+    {
+      "channel": "Gashapon machines in Japan",
+      "franchise": "Dragon Ball",
+      "id": "db-mejirushi-accessories-5",
+      "image": "https://dragon-ball-official.com/dragonball/jp/news/2026/11/s261130273_2.jpg?_=1797056520",
+      "imageAlt": "Official promotional graphic for Dragon Ball Mejirushi Accessories 5",
+      "lineup": [
+        "Son Gohan's mask",
+        "Electric rice cooker",
+        "Pilaf Machine",
+        "Pilaf",
+        "Cell's shed skin"
+      ],
+      "lineupNote": "Marker accessories for umbrellas and personal items.",
+      "name": "Dragon Ball Mejirushi Accessories 5",
+      "nameJa": "ドラゴンボール めじるしアクセサリー5",
+      "releaseLabel": "January 2027",
+      "releaseSort": "2027-01-15",
+      "sourceName": "Dragon Ball Official",
+      "sourceUrl": "https://dragon-ball-official.com/news/01_4592.html",
+      "types": 5,
+      "category": "Gashapon",
+      "priceLabel": "¥300 / spin"
+    },
+    {
+      "channel": "Gashapon machines / Gashapon Online in Japan",
+      "franchise": "Kamen Rider",
+      "id": "kr-dual-face-vol2",
+      "image": "https://img.toy-people.com/member/179524925775_1200.png",
+      "imageAlt": "Promotional graphic for DUAL FACE KAMEN RIDER vol.2",
+      "lineup": [
+        "Orga",
+        "Dark Kiva",
+        "Vram"
+      ],
+      "lineupNote": "Rider and monster forms split in one figure, about 70 mm, with display stand. Gashapon Online preorders may ship around the same period; capsule-machine sales may come first.",
+      "name": "DUAL FACE KAMEN RIDER vol.2",
+      "nameJa": "DUAL FACE 仮面ライダー vol.2",
+      "releaseLabel": "Late February 2027",
+      "releaseSort": "2027-02-25",
+      "sourceName": "Toy People",
+      "sourceUrl": "https://www.toy-people.com/en/?p=116812",
+      "types": 3,
+      "category": "Gashapon",
+      "priceLabel": "¥1,000 / spin"
+    },
+    {
+      "id": "db-fusion-world-fb12",
+      "category": "Cards",
+      "franchise": "Dragon Ball",
+      "name": "Fusion World Booster Pack: Reach the God [FB12]",
+      "nameJa": "ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック [FB12]",
+      "releaseLabel": "12 Dec 2026 (Japan / Asia English) · 18 Dec 2026 (English)",
+      "releaseSort": "2026-12-12",
+      "priceLabel": "¥240 / pack (Japan)",
+      "types": 123,
+      "channel": "Card shops in Japan / Asia; English edition in NA, LatAm, Europe, Oceania",
+      "lineup": [
+        "Vegeta",
+        "Son Goku",
+        "Beerus",
+        "Whis",
+        "Sorbet / Golden Frieza"
+      ],
+      "lineupNote": "123 card types, five new Leaders, visual alt-art cards and DRAGON BALL LEGENDS collaboration cards in the Asia English edition. Japan/Asia packs have 6 cards; English packs have 12.",
+      "image": "https://kachicollect.com/blog/wp-content/uploads/2026/12/dragon-ball-fusion-world-reach-the-god-fb12-booster-pack.png",
+      "imageAlt": "Promotional graphic for Fusion World Reach the God FB12 booster pack",
+      "sourceName": "Gaming Otaku",
+      "sourceUrl": "https://gamingotaku.com/dragon-ball-fusion-world-fb12-reach-the-god/"
+    },
+    {
+      "id": "db-fusion-world-fs13",
+      "category": "Cards",
+      "franchise": "Dragon Ball",
+      "name": "Fusion World Starter Deck: The Saiyan Raised on Earth [FS13]",
+      "nameJa": "スターターデッキ 地球育ちのサイヤ人 [FS13]",
+      "releaseLabel": "12 Dec 2026 (Japan / Asia English) · 22 Jan 2027 (English)",
+      "releaseSort": "2026-12-12",
+      "priceLabel": "¥1,650",
+      "types": 1,
+      "channel": "Card shops in Japan / Asia; English edition later",
+      "lineup": [
+        "Son Goku",
+        "Son Gohan"
+      ],
+      "lineupNote": "Starter deck built around Goku and Gohan.",
+      "image": "https://www.dbs-cardgame.com/fw/bccard/en/news/2026/09/18/SA1wBMurvV6uVjGQ/FS13_en.png",
+      "imageAlt": "Promotional graphic for Fusion World Starter Deck FS13",
+      "sourceName": "Dragon Ball Super Card Game Fusion World official site",
+      "sourceUrl": "https://www.dbs-cardgame.com/fw/en/products/01_478.html"
+    },
+    {
+      "id": "db-fusion-world-fs14",
+      "category": "Cards",
+      "franchise": "Dragon Ball",
+      "name": "Fusion World Starter Deck: The Prince of Saiyan [FS14]",
+      "nameJa": "スターターデッキ サイヤ人の王子 [FS14]",
+      "releaseLabel": "12 Dec 2026 (Japan / Asia English) · 22 Jan 2027 (English)",
+      "releaseSort": "2026-12-12",
+      "priceLabel": "¥1,650",
+      "types": 1,
+      "channel": "Card shops in Japan / Asia; English edition later",
+      "lineup": [
+        "Vegeta"
+      ],
+      "lineupNote": "Starter deck built around Vegeta, Prince of Saiyans.",
+      "image": "https://torecanavi.app/box/box_46386cb08c28.png",
+      "imageAlt": "Promotional graphic for Fusion World Starter Deck FS14",
+      "sourceName": "Gaming Otaku",
+      "sourceUrl": "https://gamingotaku.com/dragon-ball-fusion-world-fb12-reach-the-god/"
+    },
+    {
+      "id": "db-itajaga-vol11",
+      "category": "Cards",
+      "franchise": "Dragon Ball",
+      "name": "Itajaga Dragon Ball vol.11",
+      "nameJa": "イタジャガ ドラゴンボール vol.11",
+      "releaseLabel": "21 Dec 2026 (Japan)",
+      "releaseSort": "2026-12-21",
+      "priceLabel": "¥176",
+      "types": 30,
+      "channel": "Candy sections of mass retailers in Japan",
+      "lineup": [
+        "30 metallic plastic collection cards"
+      ],
+      "lineupNote": "One metallic collection card with a salad-flavoured snack in each pack.",
+      "image": "https://storage.mantan-web.jp/images/2026/12/01/20261201dog00m200047000c/001_size6.jpg",
+      "imageAlt": "Promotional graphic for Itajaga Dragon Ball vol.11",
+      "sourceName": "Inside Games",
+      "sourceUrl": "https://www.inside-games.jp/article/2026/12/01/191915.html"
+    },
+    {
+      "id": "db-fusion-world-st02",
+      "category": "Cards",
+      "franchise": "Dragon Ball",
+      "name": "Fusion World Story Booster 02 [ST02]",
+      "nameJa": "ドラゴンボールスーパーカードゲーム フュージョンワールド STORY BOOSTER 02 [ST02]",
+      "releaseLabel": "16 Jan 2027 (Japan / Asia English) · 15 Jan 2027 (English)",
+      "releaseSort": "2027-01-16",
+      "priceLabel": "¥330 / pack (Japan)",
+      "types": 85,
+      "channel": "Card shops in Japan / Asia; English edition in NA, LatAm, Europe, Oceania",
+      "lineup": [
+        "Frieza",
+        "Son Goku",
+        "Son Gohan: Youth",
+        "Cooler",
+        "Ginyu Force"
+      ],
+      "lineupNote": "85 card types with a Planet Namek / Frieza's Army flavour. Japan packs have 6 cards; English packs have 12 at US$5.99.",
+      "image": "https://samuraiswordtokyo.com/wp-content/uploads/2026/12/img_dragon_st02_jp_bf18ff27706f.webp",
+      "imageAlt": "Promotional graphic for Fusion World Story Booster 02 ST02 pack",
+      "sourceName": "Samurai Sword Tokyo",
+      "sourceUrl": "https://samuraiswordtokyo.com/blogs/news/dragon-ball-fusion-world-story-booster-02-st02-revealed-cards-release-date"
+    },
+    {
+      "id": "db-animate-beerus-stickers",
+      "category": "Stickers",
+      "franchise": "Dragon Ball",
+      "name": "Dragon Ball Super: Beerus Animate Stickers",
+      "nameJa": "アニメ『ドラゴンボール超 ビルス』ステッカー",
+      "releaseLabel": "Around 30 Jan 2027 (Japan)",
+      "releaseSort": "2027-01-30",
+      "priceLabel": "¥550 each",
+      "types": 5,
+      "channel": "Animate stores and Animate online shop in Japan",
+      "lineup": [
+        "Son Goku",
+        "Beerus"
+      ],
+      "lineupNote": "Five sticker types using newly drawn Goku and Beerus artwork, released with an Animate fair running to 21 Feb 2027.",
+      "image": "https://prcdn.freetls.fastly.net/release_image/16756/9334/16756-9334-d0f3a529365bb14f2a1325d2f3d4a124-1200x1034.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
+      "imageAlt": "Promotional graphic for Dragon Ball Super Beerus Animate stickers",
+      "sourceName": "PR Times / Animate",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000009334.000016756.html"
+    },
+    {
+      "id": "db-seal-wafer-vol18",
+      "category": "Stickers",
+      "franchise": "Dragon Ball",
+      "name": "Super Warrior Seal Wafer Super Vol.18: Impulse of Destruction",
+      "nameJa": "ドラゴンボール 超戦士シールウエハース超 破壊の衝動",
+      "releaseLabel": "February 2027 (Japan, exact day TBA)",
+      "releaseSort": "2027-02-15",
+      "priceLabel": "Box of 20 packs",
+      "types": 30,
+      "channel": "Candy sections and hobby shops in Japan",
+      "lineup": [
+        "Beerus",
+        "Broly (movie scenes)",
+        "Ultra God Rare Extreme"
+      ],
+      "lineupNote": "30 sticker types including 3 secret types, with embossed foil Ultra God Rare Extreme stickers and Dragon Ball Super: Broly scene stickers. One sticker plus a cocoa-cream wafer per pack.",
+      "image": "https://cdn.b-static.com/images/3jnf00P2Gorxo4Xscq1pu82Na5o/400x400/2027-2-20.jpg",
+      "imageAlt": "Promotional graphic for Super Warrior Seal Wafer Super Impulse of Destruction stickers",
+      "sourceName": "Hobby Genki",
+      "sourceUrl": "https://hobby-genki.com/fr/dragon-ball/103134-dragon-ball-super-warrior-seal-wafers-super-impulse-of-destruction-20pack-box-4570117934667.html"
+    }
+  ]
+}

@@ -1,29 +1,38 @@
-# Capsule Drop Calendar — Dragon Ball & Kamen Rider Gashapon Dashboard
+# Capsule Drop Calendar — Dragon Ball & Kamen Rider Gashapon, Cards & Stickers Dashboard
 
 A small static dashboard tracking the latest and forthcoming Bandai Gashapon
-releases for **Dragon Ball** and **Kamen Rider**, with promotional graphics,
-release timing, price per spin, lineups and source links.
+releases for **Dragon Ball** and **Kamen Rider**, plus **Dragon Ball** card
+and sticker products, with promotional graphics, release timing, prices,
+lineups and source links.
 
 ## What's tracked
 
 As of 12 December 2026:
 
-| Release | Franchise | Timing (Japan) | Price |
-| --- | --- | --- | --- |
-| Tsumande Tsunagete Mascot | Dragon Ball | Third week of December 2026 | ¥400 |
-| Machibouke / Still Waiting for You 5 | Kamen Rider | Fourth week of December 2026 | ¥400 |
-| Kamen Nyaider Part 5 | Kamen Rider | Fourth week of December 2026 | ¥400 |
-| Mejirushi Accessories 5 | Dragon Ball | January 2027 | ¥300 |
-| DUAL FACE KAMEN RIDER vol.2 | Kamen Rider | Late February 2027 | ¥1,000 |
+| Release | Category | Franchise | Timing | Price |
+| --- | --- | --- | --- | --- |
+| Fusion World Reach the God [FB12] | Cards | Dragon Ball | 12 Dec 2026 (Japan/Asia), 18 Dec (English) | ¥240/pack |
+| Fusion World Starter Decks [FS13]/[FS14] | Cards | Dragon Ball | 12 Dec 2026 (Japan/Asia), 22 Jan 2027 (English) | ¥1,650 each |
+| Tsumande Tsunagete Mascot | Gashapon | Dragon Ball | Third week of December 2026 | ¥400 |
+| Itajaga Dragon Ball vol.11 | Cards | Dragon Ball | 21 Dec 2026 | ¥176 |
+| Machibouke / Still Waiting for You 5 | Gashapon | Kamen Rider | Fourth week of December 2026 | ¥400 |
+| Kamen Nyaider Part 5 | Gashapon | Kamen Rider | Fourth week of December 2026 | ¥400 |
+| Mejirushi Accessories 5 | Gashapon | Dragon Ball | January 2027 | ¥300 |
+| Fusion World Story Booster 02 [ST02] | Cards | Dragon Ball | 16 Jan 2027 (Japan/Asia), 15 Jan (English) | ¥330/pack |
+| Dragon Ball Super: Beerus Animate Stickers | Stickers | Dragon Ball | Around 30 Jan 2027 | ¥550 each |
+| Super Warrior Seal Wafer Super Vol.18 | Stickers | Dragon Ball | February 2027 | Box of 20 |
+| DUAL FACE KAMEN RIDER vol.2 | Gashapon | Kamen Rider | Late February 2027 | ¥1,000 |
 
-Japanese gashapon release weeks can vary by store and area.
+Japanese gashapon release weeks can vary by store and area; card and
+sticker dates can change.
 
 ## Features
 
 - Next-drop hero with the official promotional graphic
 - Release timeline grouped by month, each card showing promo artwork,
   price badge, lineup chips, sales channel and a source link
-- Filters for Dragon Ball / Kamen Rider / your watchlist, plus search
+- Filters for Dragon Ball / Kamen Rider / Gashapon / Cards / Stickers /
+  your watchlist, plus search
 - Watch / Want / Owned marks, saved in your browser's local storage
 
 ## Run it
@@ -46,10 +55,11 @@ branch**, choose `main` and `/ (root)`.
 All release data lives in [`data/releases.json`](data/releases.json). Add a
 new object to the `releases` array with:
 
-- `id`, `franchise` (`Dragon Ball` or `Kamen Rider`), `name`, `nameJa`
+- `id`, `category` (`Gashapon`, `Cards` or `Stickers`), `franchise`
+  (`Dragon Ball` or `Kamen Rider`), `name`, `nameJa`
 - `releaseLabel` (human-readable timing) and `releaseSort` (`YYYY-MM-DD`,
   used for ordering and month grouping)
-- `priceYen`, `types`, `lineup`, `lineupNote`, `channel`
+- `priceLabel`, `types`, `lineup`, `lineupNote`, `channel`
 - `image` (promotional graphic URL), `imageAlt`
 - `sourceName`, `sourceUrl`
 
@@ -58,9 +68,12 @@ Then bump `lastUpdated`.
 Useful sources to check weekly: the official
 [Gashapon Dragon Ball page](https://gashapon.jp/dragonball/), Bandai
 Gashapon / Gashapon Online Kamen Rider pages, the
-[Dragon Ball Official site](https://dragon-ball-official.com/) and hobby
+[Dragon Ball Official site](https://dragon-ball-official.com/), the
+[Fusion World official site](https://www.dbs-cardgame.com/fw/en/) and hobby
 press such as Toy People. Japanese search terms:
-`ガシャポン ドラゴンボール` and `ガシャポン 仮面ライダー`.
+`ガシャポン ドラゴンボール`, `ガシャポン 仮面ライダー`,
+`ドラゴンボール カード 発売`, `イタジャガ ドラゴンボール` and
+`超戦士シールウエハース超`.
 
 ## Disclaimer
 

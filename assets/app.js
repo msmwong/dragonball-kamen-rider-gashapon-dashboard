@@ -49,8 +49,8 @@ function cardHtml(release) {
   <article class="card">
     <div class="card-media">
       <img src="${escapeHtml(release.image)}" alt="${escapeHtml(release.imageAlt)}" loading="lazy" />
-      <span class="franchise-badge ${franchiseClass(release.franchise)}">${escapeHtml(release.franchise)}</span>
-      <span class="price-badge">¥${release.priceYen.toLocaleString("en-US")}</span>
+      <span class="franchise-badge ${franchiseClass(release.franchise)}">${escapeHtml(release.franchise)} · ${escapeHtml(release.category || "Gashapon")}</span>
+      <span class="price-badge">${escapeHtml(release.priceLabel || "")}</span>
     </div>
     <div class="card-body">
       <h3>${escapeHtml(release.name)}</h3>
@@ -76,9 +76,9 @@ function heroHtml(release) {
       <img src="${escapeHtml(release.image)}" alt="${escapeHtml(release.imageAlt)}" />
     </div>
     <div class="hero-body">
-      <span class="next-label">Next drop · ${escapeHtml(release.franchise)}</span>
+      <span class="next-label">Next drop · ${escapeHtml(release.franchise)} · ${escapeHtml(release.category || "Gashapon")}</span>
       <h2>${escapeHtml(release.name)}</h2>
-      <p class="release-line">${escapeHtml(release.releaseLabel)} · ¥${release.priceYen.toLocaleString("en-US")} per spin</p>
+      <p class="release-line">${escapeHtml(release.releaseLabel)} · ${escapeHtml(release.priceLabel || "")}</p>
       <ul class="chips">${chips}</ul>
       <p class="meta">${escapeHtml(release.lineupNote)}</p>
       <div class="card-actions">
@@ -93,11 +93,13 @@ function visibleReleases() {
   return releases.filter((release) => {
     if (activeFilter === "watchlist") {
       if (!(marks[release.id] || []).length) return false;
+    } else if (["Gashapon", "Cards", "Stickers"].includes(activeFilter)) {
+      if ((release.category || "Gashapon") !== activeFilter) return false;
     } else if (activeFilter !== "all" && release.franchise !== activeFilter) {
       return false;
     }
     if (searchTerm) {
-      const haystack = [release.name, release.nameJa, release.franchise, ...release.lineup]
+      const haystack = [release.name, release.nameJa, release.franchise, release.category, ...release.lineup]
         .join(" ").toLowerCase();
       if (!haystack.includes(searchTerm)) return false;
     }
@@ -111,10 +113,14 @@ function render() {
 
   const dbCount = releases.filter((r) => r.franchise === "Dragon Ball").length;
   const krCount = releases.filter((r) => r.franchise === "Kamen Rider").length;
+  const cardCount = releases.filter((r) => r.category === "Cards").length;
+  const stickerCount = releases.filter((r) => r.category === "Stickers").length;
   document.getElementById("stats").innerHTML = `
     <span class="stat"><b>${releases.length}</b> tracked releases</span>
     <span class="stat"><b>${dbCount}</b> Dragon Ball</span>
-    <span class="stat"><b>${krCount}</b> Kamen Rider</span>`;
+    <span class="stat"><b>${krCount}</b> Kamen Rider</span>
+    <span class="stat"><b>${cardCount}</b> card releases</span>
+    <span class="stat"><b>${stickerCount}</b> sticker releases</span>`;
 
   const watched = releases.filter((r) => (marks[r.id] || []).length).length;
   document.getElementById("watch-count").textContent = watched;
