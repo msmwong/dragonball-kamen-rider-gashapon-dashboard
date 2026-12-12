@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capsule Drop Calendar — Dragon Ball &amp; Kamen Rider Gashapon</title>
+  <meta name="description" content="Track the latest and forthcoming Bandai Gashapon releases for Dragon Ball and Kamen Rider, with promotional graphics, release timing, prices and lineups." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">Bandai Gashapon tracker</p>
+      <h1>Capsule Drop Calendar</h1>
+      <p class="lede">Latest and forthcoming <strong>Dragon Ball</strong> and <strong>Kamen Rider</strong> gashapon releases — promo graphics, release weeks, prices per spin and full lineups.</p>
+      <div class="stats" id="stats" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="hero" class="hero" aria-label="Next drop"></section>
+
+    <section class="controls" aria-label="Filter releases">
+      <div class="filter-group" role="group" aria-label="Franchise filter">
+        <button class="filter-btn is-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Dragon Ball">Dragon Ball</button>
+        <button class="filter-btn" data-filter="Kamen Rider">Kamen Rider</button>
+        <button class="filter-btn" data-filter="watchlist">Watchlist <span id="watch-count" class="count-badge">0</span></button>
+      </div>
+      <label class="search">
+        <span class="sr-only">Search releases</span>
+        <input id="search" type="search" placeholder="Search a series or character…" autocomplete="off" />
+      </label>
+    </section>
+
+    <section id="timeline" aria-label="Release timeline"></section>
+    <p id="empty" class="empty" hidden>No releases match that filter yet.</p>
+
+    <footer class="site-footer">
+      <p id="updated"></p>
+      <p>Japan release timing shown; gashapon release weeks can vary by store and area. Prices are yen per spin.</p>
+      <p>Unofficial fan tracker. Dragon Ball, Kamen Rider, Gashapon and all promotional graphics belong to their respective owners (Bandai, Toei, Ishimori Productions, Bird Studio/Shueisha and others). Graphics are linked from the cited sources for identification only.</p>
+    </footer>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
