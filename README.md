@@ -22,6 +22,7 @@ As of 12 December 2026:
 | Dragon Ball Super: Beerus Animate Stickers | Stickers | Dragon Ball | Around 30 Jan 2027 | ¥550 each |
 | Super Warrior Seal Wafer Super Vol.18 | Stickers | Dragon Ball | February 2027 | Box of 20 |
 | DUAL FACE KAMEN RIDER vol.2 | Gashapon | Kamen Rider | Late February 2027 | ¥1,000 |
+| Super Divers Card Gummy | Cards | Dragon Ball | March 2027 | ¥2,860/box |
 
 Japanese gashapon release weeks can vary by store and area; card and
 sticker dates can change.
